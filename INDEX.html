@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+ <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Image Carousel</title>
+  <link rel="stylesheet" href="styles.css">
+  <style>@view-transition { navigation: auto; }</style>
+  <script src="/_sdk/data_sdk.js" type="text/javascript"></script>
+  <script src="/_sdk/element_sdk.js" type="text/javascript"></script>
+  <script src="https://cdn.tailwindcss.com" type="text/javascript"></script>
+ </head>
+ <body>
+  <main class="carousel-wrapper">
+   <div class="carousel-container">
+    <div class="carousel-slides">
+     <div class="carousel-slide active" data-slide="0">
+      <div class="slide-icon">
+       🎨
+      </div>
+      <h2 class="slide-title" id="slide-title-0">Creative Design</h2>
+      <p class="slide-description" id="slide-desc-0">Discover amazing visual experiences with stunning layouts and beautiful aesthetics</p>
+     </div>
+     <div class="carousel-slide" data-slide="1">
+      <div class="slide-icon">
+       🚀
+      </div>
+      <h2 class="slide-title" id="slide-title-1">Fast Performance</h2>
+      <p class="slide-description" id="slide-desc-1">Optimized for speed and smooth transitions that delight your users</p>
+     </div>
+     <div class="carousel-slide" data-slide="2">
+      <div class="slide-icon">
+       💡
+      </div>
+      <h2 class="slide-title" id="slide-title-2">Smart Features</h2>
+      <p class="slide-description" id="slide-desc-2">Intuitive controls and intelligent design that works perfectly on all devices</p>
+     </div>
+    </div>
+    <div class="carousel-controls"><button class="carousel-btn" id="prevBtn" aria-label="Previous slide">
+      <svg viewbox="0 0 24 24"><path d="M15.41 7.41L14 6l-6 6 6 6 1.41-1.41L10.83 12z" />
+      </svg></button> <button class="carousel-btn" id="nextBtn" aria-label="Next slide">
+      <svg viewbox="0 0 24 24"><path d="M10 6L8.59 7.41 13.17 12l-4.58 4.59L10 18l6-6z" />
+      </svg></button>
+    </div>
+    <div class="carousel-indicators"><button class="indicator-dot active" data-index="0" aria-label="Go to slide 1"></button> <button class="indicator-dot" data-index="1" aria-label="Go to slide 2"></button> <button class="indicator-dot" data-index="2" aria-label="Go to slide 3"></button>
+    </div>
+   </div>
+  </main>
+  <script src="script.js"></script>
+ <script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'9ab5d21b26fccd25',t:'MTc2NTI5NzEzMC4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
